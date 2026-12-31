@@ -10,7 +10,7 @@ Two small iPhone Home Screen widgets that show your week from Apple Health: how 
   &nbsp;&nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/sleep-dark.png">
-    <img src="docs/images/sleep-light.png" width="240" alt="Sleep widget: a nightly average of 6 hr 55 min, from 00:01 to 06:56, and one bar per night from bedtime to wake-up time">
+    <img src="docs/images/sleep-light.png" width="240" alt="Sleep widget: a nightly average of 6h 55m and one row per night, Saturday to Friday, with the bedtime, a bar and the wake-up time">
   </picture>
 </p>
 
@@ -20,9 +20,9 @@ Two small iPhone Home Screen widgets that show your week from Apple Health: how 
 
 | | Walking | Sleep |
 | --- | --- | --- |
-| **Big number** | Average distance per day, in km | Average sleep per night |
-| **Bars** | Distance for each day | Bedtime to wake-up time for each night, earlier times on top |
-| **Dashed lines** | The average | Average bedtime and average wake-up time |
+| **Average** | Distance per day, in km | Sleep per night, next to the title |
+| **Each day** | A bar for the distance | A row with the exact bedtime, a bar and the exact wake-up time |
+| **Dashed line** | The average | None |
 
 - The week runs from Saturday to Friday, and the newest day is in color.
 - The app shows the same two cards. Pull down to refresh them.
@@ -68,7 +68,7 @@ With a free Apple Account the app stops after 7 days. Press Run again to renew i
 
 **Sleep**
 - A night belongs to the day you wake up. It covers 6 PM the evening before to 6 PM that day, so naps in that time count too.
-- The number is your total sleep. The bar shows only the longest stretch, and gaps of up to 2 hours stay inside it.
+- The average uses your total sleep. The times and the bar show only the longest stretch, and gaps of up to 2 hours stay inside it.
 - If a night only has "In Bed" time, that time is used.
 - Nights with no data are left out of the average.
 

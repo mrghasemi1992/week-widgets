@@ -32,7 +32,7 @@ There are no tests. Check visual changes with the `#Preview`s in `Widgets/WeekWi
 - Arrays always have 7 items, index 0 is Saturday, and `nil` means no data. To change the first day, change `firstWeekday`, `dayLetters` and `dayNames` in `WeekMath` together.
 - A night runs from 6 PM to 6 PM and belongs to the wake-up day.
 - `SleepSpan` is in minutes from midnight of the wake-up day, so times before midnight are negative. Sleep `values` are total hours asleep, while spans cover only the longest stretch, so the two can differ.
-- The walking chart grows upward from zero; the sleep chart reads downward, with earlier times on top.
+- The walking chart (`WalkingChart`) has vertical bars that grow upward from zero. Sleep (`SleepRows`) has one row per night, with time running left to right. Small iPhones have a 148 pt widget, so check that the sleep header and times still fit there.
 
 ## README images
 

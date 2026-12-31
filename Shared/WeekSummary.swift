@@ -16,16 +16,6 @@ struct WeekSummary: Codable, Equatable {
     var average: Double?
     /// Sleep only: when each night started and ended. 7 items.
     var spans: [SleepSpan?]? = nil
-
-    var averageSpan: SleepSpan? {
-        let known = (spans ?? []).compactMap { $0 }
-        guard !known.isEmpty else { return nil }
-        let count = Double(known.count)
-        return SleepSpan(
-            start: known.reduce(0) { $0 + $1.start } / count,
-            end: known.reduce(0) { $0 + $1.end } / count
-        )
-    }
 }
 
 enum WeekMath {
